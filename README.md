@@ -2,6 +2,35 @@
 
 Scientific originator: Dr Nimisoere Peace Batubo, Rivers State University, Port Harcourt, Nigeria. Version 1.0.0, reporting companion 1.1.0, canonical contract 0.2.0. Synthetic research and teaching only. This is not a clinical instrument validation, diagnosis or individual probability calculator. Licensed CC BY-NC-SA 4.0 as authorised by the scientific originator. No independent clinical validation is claimed.
 
+## Publication and citation
+
+NiDDARS Version 1.0.0 was published on Zenodo on 30 December 2026. Cite the version-specific DOI when using the software in research or teaching.
+
+Batubo, N. P. (2026). *Nigerian digital dietary assessment and risk-scoring system (NiDDARS)* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25778835
+
+- [Archived software publication (Zenodo)](https://doi.org/10.5281/zenodo.25778835)
+- [Live application (Cloudflare)](https://niddars.praisenimi.workers.dev/)
+- [Version 1.0.0 release (GitHub)](https://github.com/praisenimi/NiDDARS/releases/tag/v1.0.0)
+- [Author ORCID](https://orcid.org/0000-0003-3136-4256)
+
+## Scientific provenance and related works
+
+NiDDARS integrates the Nigerian Dietary Screening Tool and Nigerian Diet Risk Score, which arose from doctoral research at the University of Leeds. The technical manuals and supporting peer-reviewed papers document the instruments and original research evidence; they do not establish independent clinical validation of this digital implementation.
+
+### Technical manuals
+
+When citing the three 2026 outputs in a single APA reference list, use 2026a for NiDRS, 2026b for NiDST and 2026c for NiDDARS. The individual software citation above uses its standalone year.
+
+- Batubo, N. P. (2026b). *Nigerian dietary screening tool (NiDST): Technical, administration and implementation manual* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25760099
+- Batubo, N. P. (2026a). *Nigerian diet risk score (NiDRS): Scientific development, validation, scoring and clinical application manual* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25762321
+
+### Doctoral thesis and peer-reviewed articles
+
+- Batubo, N. P. (2024). *Dietary assessment and prevention of hypertension in Nigeria* [Doctoral dissertation, University of Leeds]. White Rose eTheses Online. https://etheses.whiterose.ac.uk/id/eprint/35192/
+- Batubo, N. P., Auma, C. I., Moore, J. B., & Zulyniak, M. A. (2024a). The Nigerian dietary screening tool: A step toward improved patient-clinician communication in Nigerian hospitals: A pilot implementation study. *Nutrients, 16*(14), Article 2286. https://doi.org/10.3390/nu16142286
+- Batubo, N. P., Auma, C. I., Moore, J. B., & Zulyniak, M. A. (2024b). Relative validity and reproducibility of a dietary screening tool in Nigerian health care. *Current Developments in Nutrition, 8*(10), Article 104459. https://doi.org/10.1016/j.cdnut.2024.104459
+- Batubo, N. P., Auma, C. I., Moore, J. B., & Zulyniak, M. A. (2025). Evaluating modifiable hypertension risk in Nigerian adults—The Nigerian diet risk score. *Tropical Medicine & International Health, 30*(4), 260–272. https://doi.org/10.1111/tmi.14089
+
 ## Use
 Open dist/NiDDARS_Application_v1_0_0.html in a modern browser. Choose integrated NiDST + NiDRS (25 items), standalone frequency (11 items), or standalone binary (11 items). Review each response and finalise only after all questions in the selected mode have valid responses. Download the PDF or semantic HTML report. The latter is a structured, full-Unicode printable alternative to the untagged PDF. The PDF uses WinAnsi fonts; unsupported characters are transliterated where possible or identified with explicit Unicode code points. The collection retains finalised revisions during the current session only. Export JSON, CSV and the provenance sidecar before closing. The application requests a browser-generated warning while a draft or any finalised records remain in memory, even after requesting an export because successful saving cannot be inferred. The warning may not fire, particularly on mobile devices; closing or refreshing can still lose session data. Import only compatible JSON; it replaces the session after confirmation. No real patient data.
 
@@ -32,4 +61,7 @@ RC4 interface: all generic response-status options removed. The milk-type questi
 Inline SVG navigation, improved PDF character handling, conditional beforeunload warning, and explicit discard feedback. All scientific specifications, scores and the data contract remain unchanged.
 
 ## Licence and attribution
-CC BY-NC-SA 4.0 applies to the software package as authorised by the scientific originator. See LICENSE.md and RIGHTS_AND_LICENSING.md for source copyright, attribution and changes. The original thesis is not bundled. No institutional endorsement or Zenodo DOI is asserted.
+CC BY-NC-SA 4.0 applies to the software package as authorised by the scientific originator. See LICENSE.md and RIGHTS_AND_LICENSING.md for source copyright, attribution and changes. The original thesis is not bundled. No institutional endorsement is asserted. The version-specific Zenodo DOI is 10.5281/zenodo.25778835.
+
+## Release integrity
+The citation and publication links on the main branch are post-publication documentation. The original GitHub tag [v1.0.0](https://github.com/praisenimi/NiDDARS/tree/v1.0.0), release assets and Zenodo archive are preserved reference snapshots for this version. Use the checksum manifest from the corresponding tagged snapshot or Zenodo archive, not the historical manifest to validate changed documentation on main. No scientific content, scoring code, data contract or release artefact is changed by this documentation update.

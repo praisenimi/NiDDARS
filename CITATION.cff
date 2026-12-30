@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite this version and its Zenodo DOI once assigned. Cite the original thesis and relevant instrument publications for scientific provenance."
+message: "If you use NiDDARS, please cite this version using its Zenodo DOI. Cite the original thesis and relevant instrument publications for scientific provenance."
 title: "Nigerian Digital Dietary Assessment and Risk-Scoring System (NiDDARS)"
 type: software
 authors:
@@ -10,3 +10,7 @@ authors:
 version: "1.0.0"
 abstract: "Research and teaching software integrating NiDST and NiDRS using simulated records; reporting companion 1.1.0. Not clinically validated."
 license: CC-BY-NC-SA-4.0
+doi: "10.5281/zenodo.25778835"
+date-released: 2026-12-30
+repository-code: "https://github.com/praisenimi/NiDDARS"
+url: "https://niddars.praisenimi.workers.dev/"
