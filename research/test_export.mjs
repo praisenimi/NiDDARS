@@ -1,0 +1,14 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync,mkdtempSync,existsSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {importJSON} from '../src/collection.mjs';
+import {tables,produce} from './export.mjs';
+const file=new URL('./example_collection.json',import.meta.url);
+const records=importJSON(readFileSync(file,'utf8'));
+test('all modes and latest revision semantics',()=>{const t=tables(records);assert.deepEqual(t.assessments.map(r=>r.nidrs_total),[6,3,0,30,30]);assert.deepEqual(t.assessments.map(r=>r.is_latest),[0,1,1,1,1]);assert.equal(t.responses.length,97);assert.equal(t.components.length,55);});
+test('complete integrated status and standalone NiDST status null',()=>{const t=tables(records);assert.equal(t.assessments[2].nidst_status,'COMPLETE');assert.equal(t.assessments[3].nidst_status,null);assert.ok(!t.responses.some(r=>['missing','declined','unclear'].includes(r.status)));assert.ok(t.responses.some(r=>r.status==='not_applicable'&&r.response_code===null));});
+test('duplicate/broken history and invalid score records rejected',()=>{assert.throws(()=>tables([...records,records[0]]));assert.throws(()=>tables(records.slice(1)));const invalid=structuredClone(records);invalid[0].responses[10].status='missing';invalid[0].responses[10].response_code=null;assert.throws(()=>tables(invalid));});
+test('report/export reproducible, existing destination refused',()=>{const d=mkdtempSync(join(tmpdir(),'niddars-'));try{let a=join(d,'a'),b=join(d,'b');const x=produce(file,a),y=produce(file,b);assert.deepEqual(x,y);assert.equal(x.latest_score_sum,63);for(let name of ['collection.json','assessments.csv','latest_assessments.csv','responses.csv','components.csv','summary.json','reports/SIM-00000000000000000000000000000001_r1.pdf'])assert.deepEqual(readFileSync(join(a,name)),readFileSync(join(b,name)));assert.throws(()=>produce(file,a));}finally{rmSync(d,{recursive:true,force:true});}});
+test('empty collection has defined zero counts',()=>{assert.deepEqual(tables([]),{assessments:[],responses:[],components:[]});});

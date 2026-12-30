@@ -1,0 +1,11 @@
+{
+  "producer": {
+    "version": "1.0.0",
+    "build_id": "4a51a2c56c8f49c1e6493a9f66d4dea328abe357aaecdf0898b8f3155f8d1869",
+    "html_sha256": "e07d0ec7b2133090cfafdf8cb67d4f812a73d111393b5b098370d86ec50d5d67"
+  },
+  "companion_version": "1.1.0",
+  "contract": "0.2.0",
+  "collection_sha256": "9343270c406607d13646cb20d7b9f37b0438b0701164e1246ab392d4a42c8dff",
+  "note": "Reporting producer only; original record creation build is not established for imported records."
+}

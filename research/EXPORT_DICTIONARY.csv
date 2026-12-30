@@ -1,0 +1,25 @@
+table,field,type,meaning
+assessments,assessment_id,text,SIM plus 32 lowercase hex characters
+assessments,revision,integer,Contiguous revision within assessment
+assessments,is_latest,integer,1 latest revision else 0
+assessments,synthetic,integer,Always 1
+assessments,schema_version,text,Canonical contract 0.2.0
+assessments,application_version,text,Canonical source application field 0.2.0 not actual producer release; see provenance.json
+assessments,form_version,text,thesis-2024-S5.1
+assessments,score_version,text,NiDRS-TF-1.0
+assessments,mode,text,integrated or standalone_frequency or standalone_binary
+assessments,nidst_status,text,COMPLETE or INCOMPLETE or blank for standalone
+assessments,nidrs_status,text,COMPLETE for all finalised records
+assessments,nidrs_total,integer,Sum of 11 contributions from 0 to 30
+responses,assessment_id,text,Foreign key part 1
+responses,revision,integer,Foreign key part 2
+responses,item_id,text,Original canonical item identifier
+responses,status,text,answered or missing or declined or unclear or not_applicable
+responses,response_code,text,F0-F6 S0-S2 M0-M2 B0-B1 or blank for nonanswer
+components,assessment_id,text,Foreign key part 1
+components,revision,integer,Foreign key part 2
+components,component_id,text,Canonical NiDRS component identifier
+components,source_item_id,text,Foreign key to responses item within assessment and revision
+components,group_code,integer,0 lower or 1 higher threshold group
+components,points,integer,Group times original integer weight
+latest_assessments,all fields,as assessments,Subset where is_latest equals 1

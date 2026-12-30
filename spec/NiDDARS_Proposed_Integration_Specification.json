@@ -1,0 +1,487 @@
+{
+  "contract_version": "NiDDARS-C231-0.1",
+  "status": "research demonstration design; author approval pending",
+  "source_form": "thesis-2024-S5.1",
+  "source_score": "NiDRS-TF-1.0",
+  "source_score_implementation": "1.1",
+  "reference_period": "Typical week over preceding month",
+  "nidst_items": [
+    {
+      "item_id": "nidst_q01",
+      "item_number": 1,
+      "label": "Fruit",
+      "examples_or_prompt": "(such as Mango, Oranges, Pineapples, Pawpaw, Bananas, Guavas, Avocado (peas), Grapefruit, Tangerines, Soursop, Butter pear, watermelon, Cherry, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q02",
+      "item_number": 2,
+      "label": "Vegetables",
+      "examples_or_prompt": "(such as Cabbage, Carrots, Cucumber, Garden eggs, Eggplant, Broccoli, Corn, Cooked vegetables (e.g. Tomatoes, onions, peppers, bitter leaf, okazi, spinach, pumpkin, ogu), Canned vegetables, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q03",
+      "item_number": 3,
+      "label": "Rice, Millet, and Pasta",
+      "examples_or_prompt": "(such as Rice, Maise, Millet, Sorghum, Spaghetti, Macaroni, Instant noodles, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q04",
+      "item_number": 4,
+      "label": "Wheat products",
+      "examples_or_prompt": "(such as Bread, Oat, Semolina,Fonio, Wheat flour)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q05",
+      "item_number": 5,
+      "label": "Fibre-rich breakfast cereals",
+      "examples_or_prompt": "(such as Cornflakes, GoldenMorn, Weetabix, Fruit ‘n Fiber, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q06",
+      "item_number": 6,
+      "label": "Beans, and lentils",
+      "examples_or_prompt": "(such as Black-eyed peas, Brown beans, Cowpeas, Boiled beans, Moin-moin, and others )?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q07",
+      "item_number": 7,
+      "label": "Nuts and Seeds",
+      "examples_or_prompt": "(such as Groundnut, Coconut, Melon seeds, Sesame seeds, cashews, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q08",
+      "item_number": 8,
+      "label": "Red Meat",
+      "examples_or_prompt": "(such as Beef, Sheep, Lamb, Pork, Bush meat and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q09",
+      "item_number": 9,
+      "label": "White Meat",
+      "examples_or_prompt": "(such as Chicken, Turkey, Cow head, Cowskin (Kpomo), and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q10",
+      "item_number": 10,
+      "label": "Processed Meats",
+      "examples_or_prompt": "(such as Suya, Kilishi, Sausages, Nkwobi, Bacon, Corned beef, Meat pies, Gala, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q11",
+      "item_number": 11,
+      "label": "Eggs and egg products",
+      "examples_or_prompt": "(such as Boiled eggs, Fried eggs, Scrambled eggs, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q12",
+      "item_number": 12,
+      "label": "Fish and seafood",
+      "examples_or_prompt": "(such as Tilapia, Catfish, Mackerel, Shrimp, Stockfish, Smoked fish, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q13",
+      "item_number": 13,
+      "label": "Fried foods",
+      "examples_or_prompt": "(such as Akara, Puff-puff, Pancakes, Chin-chin, Buns, scotch egg, Chips (fried plantain, yam, and potatoes), Samosa, Fried fish, Fried chicken, Fried beef, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q14",
+      "item_number": 14,
+      "label": "Fast (takeaway) foods?",
+      "examples_or_prompt": "(e.g., Restaurants foods, local roadside food vendors (Mama put), Shawarma, Pizza, Burgers, fried/jollof rice, fried chicken, Suya, Small chops, Hot dog, Beef/chicken/fish rolls, Doughnuts, and others)",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q15",
+      "item_number": 15,
+      "label": "Starchy tubers",
+      "examples_or_prompt": "(such as Yam, Cassava, Plantain, Cocoyam, Potatoes, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q16",
+      "item_number": 16,
+      "label": "Soups and Stew (sauce)",
+      "examples_or_prompt": "(such as Egusi, Banga, or groundnut, vegetable, Afang, Edikaikong, Bitter leaf, Efo-Riro, Okra, Ogbono, Ewedu, Fisherman, white, Nsala soups and others), and (palm oil stew, vegetable oil stew, sauces, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q17",
+      "item_number": 17,
+      "label": "Fats and Oils",
+      "examples_or_prompt": "(such as food cooked with palm oil, vegetable oil, butter/margarine/mayonnaise, Lard, shea butter, salad cream, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q18",
+      "item_number": 18,
+      "label": "Dessert and sweets",
+      "examples_or_prompt": "(Ice cream, yoghurt, cheese, Biscuits, cakes, chocolate, sweets, and others?)",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q19",
+      "item_number": 19,
+      "label": "Fizzy (Soft) drinks and fruit juices",
+      "examples_or_prompt": "(such as Coke, Fanta, Sprite, Pepsi, Malt, Maltina, Zobo, Tiger nut, Kunu, smoothies, 5live, Pineapple juice, energy drinks and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q20",
+      "item_number": 20,
+      "label": "Alcoholic drinks",
+      "examples_or_prompt": "(such as Beer, wine, gin, whisky, spirit, liquor, champagne, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q21",
+      "item_number": 21,
+      "label": "Tea and Coffee",
+      "examples_or_prompt": "(such as green tea, black tea, Herbal tea, Lipton, Nescafe, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q22",
+      "item_number": 22,
+      "label": "Dairy- Milk or milk-based beverages",
+      "examples_or_prompt": "(such as Peak, Three Crowns, Dano, Cowbell, Loya Milk, Coast, Fura da nonon, Hollandia, Nunu, Kunun zaki, Milo, Ovaltine, Chocomilo, Nesquik, Nutri-C, Viju Milk, smoothies, and others)?",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q23",
+      "item_number": 23,
+      "label": "Seasonings",
+      "examples_or_prompt": "(such as Salt, Seasoning cubes (e.g., Maggi, Knorr), Sauce (e.g., Soy sauce, Suya sauce, Fish sauce, Oyster sauce), and others)",
+      "codes": [
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    {
+      "item_id": "nidst_q24",
+      "item_number": 24,
+      "label": "Salt use",
+      "examples_or_prompt": "How often do you add extra salt to your food at the table when eating?",
+      "codes": [
+        "S0",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "item_id": "nidst_q25",
+      "item_number": 25,
+      "label": "What type of milk do you usually drinks?",
+      "examples_or_prompt": "",
+      "codes": [
+        "M0",
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "response_labels": {
+    "F0": "Never or rarely",
+    "F1": "1–2 times/week",
+    "F2": "3–5 times/week",
+    "F3": "Daily",
+    "F4": "1–2 times/day",
+    "F5": "3–4 times/day",
+    "F6": "5+ times/day",
+    "S0": "Never or rarely",
+    "S1": "Sometimes",
+    "S2": "Always",
+    "M0": "Skim milk",
+    "M1": "Low-fat milk",
+    "M2": "Whole milk"
+  },
+  "response_statuses": [
+    "answered",
+    "missing",
+    "declined",
+    "unclear",
+    "invalid",
+    "not_applicable"
+  ],
+  "not_applicable_only": "nidst_q25",
+  "integration_mapping": [
+    {
+      "nidrs_item_id": "nidrs01",
+      "nidst_item_id": "nidst_q11",
+      "component": "Eggs and egg products",
+      "threshold": 1,
+      "weight": 3
+    },
+    {
+      "nidrs_item_id": "nidrs02",
+      "nidst_item_id": "nidst_q08",
+      "component": "Red meat",
+      "threshold": 2,
+      "weight": 3
+    },
+    {
+      "nidrs_item_id": "nidrs03",
+      "nidst_item_id": "nidst_q10",
+      "component": "Processed meat",
+      "threshold": 1,
+      "weight": 3
+    },
+    {
+      "nidrs_item_id": "nidrs04",
+      "nidst_item_id": "nidst_q13",
+      "component": "Fried foods",
+      "threshold": 2,
+      "weight": 4
+    },
+    {
+      "nidrs_item_id": "nidrs05",
+      "nidst_item_id": "nidst_q14",
+      "component": "Fast foods",
+      "threshold": 2,
+      "weight": 2
+    },
+    {
+      "nidrs_item_id": "nidrs06",
+      "nidst_item_id": "nidst_q16",
+      "component": "Soups and stews",
+      "threshold": 3,
+      "weight": 1
+    },
+    {
+      "nidrs_item_id": "nidrs07",
+      "nidst_item_id": "nidst_q17",
+      "component": "Fats and oils",
+      "threshold": 3,
+      "weight": 2
+    },
+    {
+      "nidrs_item_id": "nidrs08",
+      "nidst_item_id": "nidst_q18",
+      "component": "Desserts and sweets",
+      "threshold": 1,
+      "weight": 3
+    },
+    {
+      "nidrs_item_id": "nidrs09",
+      "nidst_item_id": "nidst_q19",
+      "component": "Soft drinks",
+      "threshold": 2,
+      "weight": 3
+    },
+    {
+      "nidrs_item_id": "nidrs10",
+      "nidst_item_id": "nidst_q20",
+      "component": "Alcoholic drinks",
+      "threshold": 1,
+      "weight": 3
+    },
+    {
+      "nidrs_item_id": "nidrs11",
+      "nidst_item_id": "nidst_q23",
+      "component": "Salt and seasonings",
+      "threshold": 3,
+      "weight": 3
+    }
+  ],
+  "total_range": [
+    0,
+    30
+  ],
+  "clinical_category": null,
+  "numeric_daily_intake": "not implemented",
+  "note": "Only a categorical threshold-form total. No legacy score, diagnostic classification or risk probability."
+}

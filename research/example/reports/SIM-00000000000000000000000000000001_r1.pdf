@@ -1,0 +1,139 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4141 >>
+stream
+BT /F2 20 Tf 1 0 0 1 42 795 Tm (NiDDARS) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 775 Tm (Nigerian Digital Dietary Assessment and Risk-Scoring System) Tj ET
+0.65 G 0.5 w 42 763 m 553 763 l S 0 G
+BT /F2 12 Tf 1 0 0 1 42 750 Tm (Individual assessment report - synthetic demonstration) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 729 Tm (Mode: Integrated NiDST + NiDRS | Revision: 1) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 712 Tm (Assessment ID: SIM-00000000000000000000000000000001) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 695 Tm (Reference period: Typical week over preceding month) Tj ET
+BT /F2 18 Tf 1 0 0 1 42 678 Tm (NiDRS total: 6 / 30) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 651 Tm (NiDRS status: COMPLETE | NiDST status: COMPLETE) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 634 Tm (Hypertension-related dietary risk - provisional) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 613 Tm (Lower dietary-risk group) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 596 Tm (Using the historical cut-off of 11.3, scores above 11.3 \(12\22630 on the integer) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 583 Tm (form\) fall into the provisional higher dietary-risk group, while scores of) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 570 Tm (11.3 or below \(0\22611\) fall into the provisional lower dietary-risk group. This) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 557 Tm (classification has not been clinically validated for the digital integer) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 544 Tm (score. It does not diagnose hypertension or estimate individual probability. A) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 531 Tm (lower score does not exclude hypertension.) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 514 Tm (Batubo \(2024\), pp. 171\226172, 177; Batubo et al. \(2025\), discussion,) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 501 Tm (doi:10.1111/tmi.14089.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 484 Tm (Educational dietary recommendations) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 463 Tm (Maintain healthy dietary habits, review any contributing components and) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 450 Tm (continue routine measured blood pressure assessment.) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 433 Tm (Eggs and egg products \(3 points\): Review egg portions and preparation; choose) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 420 Tm (boiled rather than fried eggs where appropriate.) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 403 Tm (Processed meat \(3 points\): Reduce frequent processed meats; choose less) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 390 Tm (processed protein sources.) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 373 Tm (For hypertension prevention, discuss a balanced diet rich in vegetables,) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 360 Tm (fruit, legumes and whole grains, less salt, free sugars and saturated/trans) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 347 Tm (fats, and regular physical activity as appropriate. Follow existing) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 334 Tm (professional advice; do not change treatment on the basis of this score.) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 317 Tm (World Health Organization, Hypertension fact sheet:) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 304 Tm (https://www.who.int/news-room/fact-sheets/detail/hypertension) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 287 Tm (NiDRS component contributions) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 266 Tm (1. Eggs and egg products | 3/3 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 249 Tm (2. Red meat | 0/3 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 232 Tm (3. Processed meat | 3/3 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 215 Tm (4. Fried foods | 0/4 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 198 Tm (5. Fast foods | 0/2 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 181 Tm (6. Soups and stews | 0/1 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 164 Tm (7. Fats and oils | 0/2 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 147 Tm (8. Desserts and sweets | 0/3 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 130 Tm (9. Soft drinks | 0/3 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 113 Tm (10. Alcoholic drinks | 0/3 points) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 96 Tm (11. Salt and seasonings | 0/3 points) Tj ET
+BT /F1 9 Tf 1 0 0 1 42 37 Tm (Synthetic demonstration - NiDDARS | Page 1 of 2) Tj ET
+BT /F1 8 Tf 1 0 0 1 42 24 Tm (Original thesis copyright: \251 2024 The University of Leeds and Nimisoere Batubo) Tj ET
+BT /F1 8 Tf 1 0 0 1 42 13 Tm (CC BY-NC-SA 4.0 | https://creativecommons.org/licenses/by-nc-sa/4.0/) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3871 >>
+stream
+BT /F2 20 Tf 1 0 0 1 42 795 Tm (NiDDARS) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 775 Tm (Nigerian Digital Dietary Assessment and Risk-Scoring System) Tj ET
+0.65 G 0.5 w 42 763 m 553 763 l S 0 G
+BT /F2 12 Tf 1 0 0 1 42 750 Tm (Recorded questionnaire responses) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 729 Tm (1. Fruit | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 712 Tm (2. Vegetables | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 695 Tm (3. Rice, Millet, and Pasta | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 678 Tm (4. Wheat products | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 661 Tm (5. Fibre-rich breakfast cereals | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 644 Tm (6. Beans, and lentils | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 627 Tm (7. Nuts and Seeds | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 610 Tm (8. Red Meat | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 593 Tm (9. White Meat | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 576 Tm (10. Processed Meats | 1\2262 times/week [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 559 Tm (11. Eggs and egg products | 1\2262 times/week [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 542 Tm (12. Fish and seafood | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 525 Tm (13. Fried foods | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 508 Tm (14. Fast \(takeaway\) foods | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 491 Tm (15. Starchy tubers | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 474 Tm (16. Soups and Stew \(sauce\) | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 457 Tm (17. Fats and Oils | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 440 Tm (18. Dessert and sweets | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 423 Tm (19. Fizzy \(Soft\) drinks and fruit juices | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 406 Tm (20. Alcoholic drinks | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 389 Tm (21. Tea and Coffee | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 372 Tm (22. Dairy- Milk or milk-based beverages | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 355 Tm (23. Seasonings | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 338 Tm (24. Salt use | Never or rarely [answered]) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 321 Tm (25. What type of milk do you usually drink? | Skim milk [answered]) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 304 Tm (Scientific attribution and versions) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 283 Tm (Dr Nimisoere Peace Batubo | College of Medical Sciences, Rivers State) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 270 Tm (University, Port Harcourt, Nigeria.) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 253 Tm (Form: thesis-2024-S5.1 | Score: NiDRS-TF-1.0 | Contract: 0.2.0 | Producer:) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 240 Tm (1.0.0) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 223 Tm (Producer build:) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 210 Tm (4a51a2c56c8f49c1e6493a9f66d4dea328abe357aaecdf0898b8f3155f8d1869) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 193 Tm (Historical fractional scores and published performance do not transfer to this) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 180 Tm (integer form. Use the accessible HTML report for the full Unicode text. PDF) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 167 Tm (uses WinAnsi and explicit transliteration or code point notation where needed.) Tj ET
+BT /F3 10 Tf 1 0 0 1 42 150 Tm (Synthetic research and teaching demonstration. No patient data are authorised.) Tj ET
+BT /F1 9 Tf 1 0 0 1 42 37 Tm (Synthetic demonstration - NiDDARS | Page 2 of 2) Tj ET
+BT /F1 8 Tf 1 0 0 1 42 24 Tm (Original thesis copyright: \251 2024 The University of Leeds and Nimisoere Batubo) Tj ET
+BT /F1 8 Tf 1 0 0 1 42 13 Tm (CC BY-NC-SA 4.0 | https://creativecommons.org/licenses/by-nc-sa/4.0/) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000415 00000 n 
+0000000561 00000 n 
+0000004753 00000 n 
+0000004899 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+8821
+%%EOF

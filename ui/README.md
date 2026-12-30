@@ -1,0 +1,2 @@
+# Browser application
+Run python ui/build.py from the project root. The generated HTML is self-contained and uses a hash-based Content Security Policy; no network action is necessary for assessment. Source-link navigation is voluntary. The browser stores records in memory only. No actual patient data. Run node ui/test_ui_logic.mjs for the DOM test-double regression suite and python ui/test_cross_browser.py for actual browser tests where Playwright engines are installed. Current candidate browser and physical-device results remain outstanding.

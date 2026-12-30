@@ -1,0 +1,6 @@
+assessment_id,revision,is_latest,synthetic,schema_version,application_version,form_version,score_version,mode,nidst_status,nidrs_status,nidrs_total
+"SIM-00000000000000000000000000000001","1","0","1","0.2.0","0.2.0","thesis-2024-S5.1","NiDRS-TF-1.0","integrated","COMPLETE","COMPLETE","6"
+"SIM-00000000000000000000000000000001","2","1","1","0.2.0","0.2.0","thesis-2024-S5.1","NiDRS-TF-1.0","integrated","COMPLETE","COMPLETE","3"
+"SIM-00000000000000000000000000000002","1","1","1","0.2.0","0.2.0","thesis-2024-S5.1","NiDRS-TF-1.0","integrated","COMPLETE","COMPLETE","0"
+"SIM-00000000000000000000000000000003","1","1","1","0.2.0","0.2.0","thesis-2024-S5.1","NiDRS-TF-1.0","standalone_frequency",,"COMPLETE","30"
+"SIM-00000000000000000000000000000004","1","1","1","0.2.0","0.2.0","thesis-2024-S5.1","NiDRS-TF-1.0","standalone_binary",,"COMPLETE","30"

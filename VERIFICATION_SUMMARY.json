@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "scope": "Computational verification; not live compatibility or clinical validation",
+  "node_tests": 4410,
+  "node_failures": 0,
+  "python_checks": 2224,
+  "python_failures": 0,
+  "source_oracle_combinations": 6144,
+  "simulated_interface_checks": 17,
+  "database": {
+    "revisions": 5,
+    "unique_assessments": 4,
+    "response_rows": 97,
+    "component_rows": 55,
+    "latest_total_sum": 63,
+    "corrupt_cases_rejected": 9
+  },
+  "calc_xlsx_roundtrip": {
+    "status": "PASS",
+    "tables": 4,
+    "differences": 0,
+    "native_excel_test": "NOT RUN in computational verification"
+  },
+  "pdf": {
+    "reports": 5,
+    "pages_per_report": 2,
+    "all_text_bounds_passed": true,
+    "licence_attribution": "verified"
+  },
+  "browser_engine_execution": "NOT RUN; binaries unavailable",
+  "physical_device_print_screen_reader_native_SPSS_R": "Not established by computational verification",
+  "source_spec_and_engines_unchanged": true,
+  "external_evaluation": "Supplied RC6 static evaluation recommended dissemination without further corrections subject to manual checks. Not clinical validation.",
+  "build": {
+    "version": "1.0.0",
+    "build_id": "4a51a2c56c8f49c1e6493a9f66d4dea328abe357aaecdf0898b8f3155f8d1869",
+    "html_sha256": "e07d0ec7b2133090cfafdf8cb67d4f812a73d111393b5b098370d86ec50d5d67"
+  }
+}

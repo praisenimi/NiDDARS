@@ -1,0 +1,10 @@
+import {blank,change,finalise,report} from './core.mjs';
+import {createStore,exportJSON,exportCSV} from './collection.mjs';
+import {mkdirSync,writeFileSync} from 'node:fs';
+let r=blank('integrated','SIM-00000000000000000000000000000001');
+for(const row of r.responses)r=change(r,row.item_id,'answered',row.item_id==='nidst_q24'?'S0':row.item_id==='nidst_q25'?'M0':['nidst_q11','nidst_q10'].includes(row.item_id)?'F1':'F0');
+r=finalise(r);const store=createStore();store.save(r);
+mkdirSync('output',{recursive:true});
+writeFileSync('output/simulated_report.json',JSON.stringify(report(r),null,2)+'\n');
+writeFileSync('output/simulated_collection.json',exportJSON(store.list()));writeFileSync('output/simulated_records.csv',exportCSV(store.list()));
+console.log('Synthetic example total:',report(r).result.nidrs_total);

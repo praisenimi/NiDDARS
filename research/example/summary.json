@@ -1,0 +1,17 @@
+{
+  "companion_version": "1.1.0",
+  "app_version": "1.0.0",
+  "build_id": "4a51a2c56c8f49c1e6493a9f66d4dea328abe357aaecdf0898b8f3155f8d1869",
+  "contract": "0.2.0",
+  "revisions": 5,
+  "unique_assessments": 4,
+  "responses": 97,
+  "components": 55,
+  "latest_score_sum": 63,
+  "latest_totals": [
+    3,
+    0,
+    30,
+    30
+  ]
+}

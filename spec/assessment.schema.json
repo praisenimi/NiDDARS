@@ -1,0 +1,2860 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NiDDARS canonical synthetic assessment",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "application_version",
+    "form_version",
+    "score_version",
+    "synthetic",
+    "assessment_id",
+    "revision",
+    "state",
+    "mode",
+    "responses"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "application_version": {
+      "const": "0.2.0"
+    },
+    "form_version": {
+      "const": "thesis-2024-S5.1"
+    },
+    "score_version": {
+      "const": "NiDRS-TF-1.0"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "assessment_id": {
+      "type": "string",
+      "pattern": "^SIM-[0-9a-f]{32}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "state": {
+      "enum": [
+        "draft",
+        "finalised"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "integrated",
+        "standalone_frequency",
+        "standalone_binary"
+      ]
+    },
+    "responses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item_id",
+          "status",
+          "response_code"
+        ],
+        "properties": {
+          "item_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "answered",
+              "missing",
+              "declined",
+              "unclear",
+              "invalid",
+              "not_applicable"
+            ]
+          },
+          "response_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "integrated"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "responses": {
+            "minItems": 25,
+            "maxItems": 25,
+            "allOf": [
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q01"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q02"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q03"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q04"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q05"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q06"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q07"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q08"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q09"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q10"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q11"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q12"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q13"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q14"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q15"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q16"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q17"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q18"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q19"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q20"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q21"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q22"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q23"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q24"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "S0",
+                              "S1",
+                              "S2"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidst_q25"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid",
+                        "not_applicable"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "M0",
+                              "M1",
+                              "M2"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "standalone_frequency"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "responses": {
+            "minItems": 11,
+            "maxItems": 11,
+            "allOf": [
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs01"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs02"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs03"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs04"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs05"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs06"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs07"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs08"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs09"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs10"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs11"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "F0",
+                              "F1",
+                              "F2",
+                              "F3",
+                              "F4",
+                              "F5",
+                              "F6"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "standalone_binary"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "responses": {
+            "minItems": 11,
+            "maxItems": 11,
+            "allOf": [
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs01"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs02"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs03"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs04"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs05"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs06"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs07"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs08"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs09"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs10"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              },
+              {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "item_id": {
+                      "const": "nidrs11"
+                    },
+                    "status": {
+                      "enum": [
+                        "answered",
+                        "missing",
+                        "declined",
+                        "unclear",
+                        "invalid"
+                      ]
+                    }
+                  },
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "status": {
+                            "const": "answered"
+                          }
+                        }
+                      },
+                      "then": {
+                        "properties": {
+                          "response_code": {
+                            "enum": [
+                              "B0",
+                              "B1"
+                            ]
+                          }
+                        }
+                      },
+                      "else": {
+                        "properties": {
+                          "response_code": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "required": [
+                    "item_id",
+                    "status",
+                    "response_code"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 1
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite this version and its Zenodo DOI once assigned. Cite the original thesis and relevant instrument publications for scientific provenance."
+title: "Nigerian Digital Dietary Assessment and Risk-Scoring System (NiDDARS)"
+type: software
+authors:
+  - family-names: Batubo
+    given-names: Nimisoere Peace
+    orcid: "https://orcid.org/0000-0003-3136-4256"
+    affiliation: "Rivers State University, Port Harcourt, Nigeria"
+version: "1.0.0"
+abstract: "Research and teaching software integrating NiDST and NiDRS using simulated records; reporting companion 1.1.0. Not clinically validated."
+license: CC-BY-NC-SA-4.0
